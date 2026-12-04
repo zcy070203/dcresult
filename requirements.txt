@@ -1,25 +1,9 @@
-# 镁盐电解液 HOMO/LUMO 预测项目依赖
-# 安装：python -m pip install -r requirements.txt
-# 版本为本机实测可运行的版本；重新训练后若要在别处加载 .pkl，scikit-learn 必须保持一致
-
-# --- 直接使用（notebook 与 app.py 都 import） ---
-numpy==2.2.1
-pandas==2.2.3
-scikit-learn==1.9.1
-joblib==1.6.0
-
-# --- notebook 作图 ---
-matplotlib==3.10.0
+streamlit
+pandas==2.1.4
+numpy==1.26.4
+scikit-learn==1.4.2
+joblib
+matplotlib==3.8.4
 seaborn==0.13.2
-
-# --- pandas 读取 .xlsx 必需（代码里没有 import，但 read_excel 依赖它） ---
-openpyxl==3.1.5
-
-# --- seaborn 的 histplot(kde=True) 内部调用 scipy.stats ---
-scipy==1.18.1
-
-# --- 网页端 ---
-streamlit==1.67.0
-
-# --- 运行 notebook 的内核（用 VS Code / Jupyter 均可） ---
-ipykernel==7.4.0
+openpyxl==3.1.2
+scipy==1.12.0
